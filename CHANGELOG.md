@@ -1,5 +1,14 @@
 # Changelog
 
+## [9.44.3](https://github.com/equinor/ops-actions/compare/v9.44.2...v9.44.3) (2026-12-01)
+
+
+### Dependencies
+
+* bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ([#1171](https://github.com/equinor/ops-actions/issues/1171)) ([fc8c046](https://github.com/equinor/ops-actions/commit/fc8c046677b2a6e27ab8d90a5bc77029f595959c))
+* bump databricks/setup-cli from 1.26.0 to 1.27.0 ([#1170](https://github.com/equinor/ops-actions/issues/1170)) ([ae2a4e5](https://github.com/equinor/ops-actions/commit/ae2a4e5039ea71c90688e09f2b64d74f9f4bc3ba))
+* bump the codeql group with 3 updates ([#1169](https://github.com/equinor/ops-actions/issues/1169)) ([ae854da](https://github.com/equinor/ops-actions/commit/ae854da6c751467628d9d5b6edaac353a42e0ec9))
+
 ## [9.44.2](https://github.com/equinor/ops-actions/compare/v9.44.1...v9.44.2) (2026-11-24)
 
 
