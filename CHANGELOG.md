@@ -1,5 +1,13 @@
 # Changelog
 
+## [9.44.4](https://github.com/equinor/ops-actions/compare/v9.44.3...v9.44.4) (2026-12-08)
+
+
+### Dependencies
+
+* bump databricks/setup-cli from 1.27.0 to 1.28.0 ([#1175](https://github.com/equinor/ops-actions/issues/1175)) ([8332479](https://github.com/equinor/ops-actions/commit/83324799346188df416d73ce091e31c2c5aebdcf))
+* bump the codeql group with 3 updates ([#1174](https://github.com/equinor/ops-actions/issues/1174)) ([1571583](https://github.com/equinor/ops-actions/commit/15715839707727904cbc1027bf934ac2cb613645))
+
 ## [9.44.3](https://github.com/equinor/ops-actions/compare/v9.44.2...v9.44.3) (2026-12-01)
 
 
