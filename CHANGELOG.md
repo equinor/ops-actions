@@ -1,5 +1,14 @@
 # Changelog
 
+## [9.44.5](https://github.com/equinor/ops-actions/compare/v9.44.4...v9.44.5) (2026-12-22)
+
+
+### Dependencies
+
+* bump databricks/setup-cli from 1.30.0 to 1.31.0 ([#1182](https://github.com/equinor/ops-actions/issues/1182)) ([01aa74c](https://github.com/equinor/ops-actions/commit/01aa74c944efd7d03695c6f107304db47e2e99af))
+* bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#1181](https://github.com/equinor/ops-actions/issues/1181)) ([e86943b](https://github.com/equinor/ops-actions/commit/e86943b3f803909ed89e4e61d12be99ec69d0456))
+* bump the codeql group with 3 updates ([#1180](https://github.com/equinor/ops-actions/issues/1180)) ([6ba0e8b](https://github.com/equinor/ops-actions/commit/6ba0e8bc5e5cb731088b2cc357368d999e306d31))
+
 ## [9.44.4](https://github.com/equinor/ops-actions/compare/v9.44.3...v9.44.4) (2026-12-15)
 
 
