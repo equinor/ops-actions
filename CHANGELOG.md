@@ -1,5 +1,14 @@
 # Changelog
 
+## [9.44.6](https://github.com/equinor/ops-actions/compare/v9.44.5...v9.44.6) (2026-12-29)
+
+
+### Dependencies
+
+* bump azure/login from 3.1.0 to 3.1.1 ([#1186](https://github.com/equinor/ops-actions/issues/1186)) ([3f6debb](https://github.com/equinor/ops-actions/commit/3f6debbdbcbf9d68ac46a983bc883f6d65e35561))
+* bump databricks/setup-cli from 1.31.0 to 1.32.0 ([#1184](https://github.com/equinor/ops-actions/issues/1184)) ([59a4187](https://github.com/equinor/ops-actions/commit/59a418761c07369127b853c7f118f4624c099899))
+* bump googleapis/release-please-action from 5.0.3 to 5.0.4 ([#1185](https://github.com/equinor/ops-actions/issues/1185)) ([37e97eb](https://github.com/equinor/ops-actions/commit/37e97ebe535645df9e70b64ff682836424d1a53c))
+
 ## [9.44.5](https://github.com/equinor/ops-actions/compare/v9.44.4...v9.44.5) (2026-12-22)
 
 
